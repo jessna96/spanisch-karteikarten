@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Spanisch Karteikarten</title>
+<meta name="theme-color" content="#58cc02">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Vokabeln">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#131f24);--ink:light-dark(#3c3c3c,#f1f7fb);--mute:light-dark(#777,#9fb0b8);--line:light-dark(#e5e5e5,#37464f);--soft:light-dark(#f7f7f7,#1b2a31);--g:#58cc02;--gd:#58a700;--r:#ff4b4b;--rd:#d33131;--b:#1cb0f6;--bd:#1899d6;--o:#ff9600}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:700 16px/1.45 Nunito,system-ui,sans-serif;overflow-x:clip;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+button:focus-visible,input:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.hide{display:none!important}
+.no-tts .say{display:none!important}
+.btn{display:block;width:100%;min-height:52px;border-radius:16px;font-weight:900;font-size:16px;letter-spacing:.3px;text-transform:uppercase;color:#fff;background:var(--g);box-shadow:0 4px 0 var(--gd);transition:transform .06s}
+.btn:active{transform:translateY(4px);box-shadow:none}
+.btn.red{background:var(--r);box-shadow:0 4px 0 var(--rd)}
+.btn.ghost{background:var(--bg);color:var(--b);border:2px solid var(--line);box-shadow:0 4px 0 var(--line)}
+.btn:disabled{background:var(--line);box-shadow:0 4px 0 var(--line);color:var(--mute)}
+.wrap{max-width:560px;margin:0 auto;padding:16px 18px 24px;min-height:100%;display:flex;flex-direction:column}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="no-tts">
+
+<style>
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:4px 0 8px}
+.top h1{font-size:24px;font-weight:900;margin:0;line-height:1.1}
+.streak{display:flex;align-items:center;gap:4px;color:var(--o);font-weight:900;font-size:18px}
+.streak svg{width:22px;height:22px}
+.streak.off{color:var(--mute)}
+.stack{position:relative;height:250px;margin:22px 8px 30px}
+.stack i{position:absolute;inset:0;border-radius:24px;border:2px solid var(--line);background:var(--soft)}
+.stack i:nth-child(1){transform:rotate(-7deg) translate(-8px,6px)}
+.stack i:nth-child(2){transform:rotate(5deg) translate(8px,2px)}
+.face{position:absolute;inset:0;border-radius:24px;background:var(--bg);border:2px solid var(--line);border-bottom-width:5px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px}
+.big{font-size:84px;font-weight:900;line-height:1;color:var(--g)}
+.face .lbl{font-size:18px;font-weight:800;color:var(--mute);margin-top:6px}
+.face .sub{font-size:14px;color:var(--mute);margin-top:14px;font-weight:700}
+.bars{margin:26px 0 6px;display:grid;gap:12px}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 2.5em;align-items:center;gap:10px;font-size:15px}
+.bar span:last-child{text-align:right;color:var(--mute)}
+.track{height:14px;border-radius:8px;background:var(--line);overflow:hidden}
+.track b{display:block;height:100%;border-radius:8px;width:0;transition:width .5s}
+.status{color:var(--mute);text-align:center;font-size:15px;margin:8px 0}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto;padding-top:22px}
+.tab{min-height:48px;border-radius:14px;border:2px solid var(--line);font-weight:900;color:var(--mute);text-transform:uppercase;font-size:14px}
+.tab.on{border-color:var(--b);color:var(--b);background:color-mix(in srgb,var(--b) 10%,transparent)}
+</style>
+<section id="home" class="wrap">
+  <div class="top">
+    <h1>Spanisch</h1>
+    <div class="streak off" id="streak" title="Tage in Folge gelernt"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 2 1 3 2 3-1-3 0-7 1-9.5Z"/></svg><span id="streakN">0</span></div>
+  </div>
+  <div class="stack"><i></i><i></i>
+    <div class="face"><div class="big" id="dueN">–</div><div class="lbl" id="dueL">Lade Karten …</div><div class="sub" id="dueSub"></div></div>
+  </div>
+  <button class="btn" id="start" disabled>Lernen</button>
+  <p class="status" id="status"></p>
+  <div class="bars" id="bars"></div>
+  <div class="tabs"><button class="tab on">Lernen</button><button class="tab" id="toList">Wörter</button></div>
+</section>
+
+<style>
+.lhead{display:flex;align-items:center;gap:14px;padding:6px 0 18px}
+.x{width:44px;height:44px;display:grid;place-items:center;color:var(--mute);flex:none}
+.x svg{width:22px;height:22px}
+.prog{flex:1;height:16px;border-radius:10px;background:var(--line);overflow:hidden}
+.prog b{display:block;height:100%;width:0;background:var(--g);border-radius:10px;transition:width .35s;box-shadow:inset 0 4px 0 rgba(255,255,255,.25)}
+.dir{font-size:13px;font-weight:900;color:var(--b);text-transform:uppercase;letter-spacing:.5px;margin-bottom:10px}
+.card{position:relative;flex:none;height:min(54vh,430px);min-height:300px;margin-bottom:10px;perspective:1400px;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;cursor:pointer}
+.card.dragging{transition:none}
+.card.snap{transition:transform .25s}
+.card.pop{animation:pop .28s ease-out}
+@keyframes pop{from{opacity:0;transform:scale(.92) translateY(10px)}}
+.flipper{position:absolute;inset:0;transform-style:preserve-3d;-webkit-transform-style:preserve-3d;transition:transform .55s cubic-bezier(.3,1.35,.5,1)}
+.flipper.flipped{transform:rotateY(180deg)}
+.flipper.noanim{transition:none}
+.side{position:absolute;inset:0;border-radius:24px;border:2px solid var(--line);border-bottom-width:5px;background:var(--bg);padding:24px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;backface-visibility:hidden;-webkit-backface-visibility:hidden;transform:translateZ(1px);overflow:auto;transition:border-color .15s,background .15s}
+.side.backside{transform:rotateY(180deg) translateZ(1px)}
+.card.ok .side{border-color:var(--g);background:color-mix(in srgb,var(--g) 8%,var(--bg))}
+.card.no .side{border-color:var(--r);background:color-mix(in srgb,var(--r) 8%,var(--bg))}
+.mini{color:var(--mute);font-size:16px;margin-bottom:14px}
+.word{font-size:clamp(28px,8vw,40px);font-weight:900;line-height:1.15;overflow-wrap:anywhere}
+.typ{color:var(--mute);font-size:15px;margin-top:8px}
+.say{width:48px;height:48px;border-radius:14px;background:var(--b);box-shadow:0 4px 0 var(--bd);color:#fff;display:inline-grid;place-items:center;margin-top:14px;flex:none}
+.say:active{transform:translateY(4px);box-shadow:none}
+.say svg{width:24px;height:24px}
+.say.sm{width:36px;height:36px;border-radius:10px;margin:0;box-shadow:0 3px 0 var(--bd)}
+.say.sm svg{width:18px;height:18px}
+.backside .word{color:var(--g)}
+.sent{margin-top:18px;background:var(--soft);border-radius:14px;padding:12px 14px;text-align:left;display:flex;gap:12px;align-items:flex-start}
+.sent p{margin:0;font-size:16px}.sent p+p{color:var(--mute);font-weight:600;margin-top:4px;font-size:15px}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding-top:24px}
+.acts .btn{font-size:14px}
+</style>
+<section id="learn" class="wrap hide">
+  <div class="lhead">
+    <button class="x" id="quit" aria-label="Beenden"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+    <div class="prog"><b id="progB"></b></div>
+  </div>
+  <div class="dir" id="dir"></div>
+  <div class="card" id="card">
+    <div class="flipper" id="flipper">
+      <div class="side">
+        <div class="word" id="front"></div>
+        <div class="typ" id="typ"></div>
+        <button class="say" id="sayFront" aria-label="Vorlesen"></button>
+      </div>
+      <div class="side backside">
+        <div class="mini" id="mini"></div>
+        <div class="word" id="back"></div>
+        <button class="say" id="sayBack" aria-label="Vorlesen"></button>
+        <div class="sent hide" id="sent"><button class="say sm" id="saySent" aria-label="Satz vorlesen"></button><div><p id="sEs"></p><p id="sDe"></p></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="acts hide" id="acts"><button class="btn red" id="no">Nicht gewusst</button><button class="btn" id="yes">Gewusst</button></div>
+  <button class="btn ghost" id="flip" style="margin-top:18px">Umdrehen</button>
+</section>
+
+<style>
+.done{text-align:center;justify-content:center;gap:8px}
+.done h2{font-size:34px;font-weight:900;color:var(--o);margin:0}
+.trophy{width:140px;height:140px;margin:0 auto 10px}
+.kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0 28px}
+.kpi{border:2px solid var(--line);border-radius:16px;padding:12px 6px}
+.kpi b{display:block;font-size:26px;font-weight:900}
+.kpi span{font-size:12px;color:var(--mute);text-transform:uppercase;font-weight:900}
+</style>
+<section id="done" class="wrap done hide">
+  <svg class="trophy" viewBox="0 0 140 140"><circle cx="70" cy="70" r="66" fill="#ffc800" opacity=".18"/><path d="M45 32h50v22a25 25 0 0 1-50 0Z" fill="#ffc800"/><path d="M45 38H30a14 14 0 0 0 16 20M95 38h15a14 14 0 0 1-16 20" fill="none" stroke="#ffc800" stroke-width="7"/><rect x="63" y="78" width="14" height="16" fill="#e5a800"/><rect x="48" y="94" width="44" height="12" rx="4" fill="#e5a800"/><path d="M58 40l4 12-4 6" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".6"/></svg>
+  <h2>¡Muy bien!</h2>
+  <div style="color:var(--mute)" id="doneTxt">Runde geschafft</div>
+  <div class="kpis"><div class="kpi"><b id="kN">0</b><span>Karten</span></div><div class="kpi"><b id="kP">0%</b><span>Gewusst</span></div><div class="kpi" style="color:var(--o)"><b id="kS">0</b><span>Serie</span></div></div>
+  <button class="btn" id="back">Weiter</button>
+</section>
+
+<style>
+.search{width:100%;min-height:48px;border-radius:14px;border:2px solid var(--line);background:var(--soft);color:var(--ink);font:700 16px Nunito,system-ui,sans-serif;padding:0 14px;margin:6px 0 12px}
+.cnt{color:var(--mute);font-size:14px;margin-bottom:6px}
+.items{list-style:none;margin:0;padding:0}
+.items li{display:flex;align-items:center;gap:12px;padding:12px 2px;border-bottom:2px solid var(--line)}
+.items .t{flex:1}
+.items .es{font-weight:900;font-size:17px;overflow-wrap:anywhere}
+.items .de{color:var(--mute);font-weight:600;font-size:15px;overflow-wrap:anywhere}
+.pill{font-size:12px;font-weight:900;border-radius:10px;padding:3px 9px;flex:none;color:#fff}
+.bk{margin-top:26px;display:grid;gap:12px}.bk p{margin:0;color:var(--mute);font-size:14px;font-weight:600}
+.p-new{background:var(--b)}.p-learn{background:var(--o)}.p-ok{background:var(--g)}
+</style>
+<section id="list" class="wrap hide">
+  <div class="top"><h1>Meine Wörter</h1></div>
+  <input class="search" id="q" type="search" placeholder="Suchen …" autocomplete="off">
+  <div class="cnt" id="cnt"></div>
+  <ul class="items" id="items"></ul>
+  <div class="bk"><p>Dein Lernstand liegt nur auf diesem Gerät. Sichere ihn ab und zu:</p>
+    <button class="btn ghost" id="exp">Backup speichern</button>
+    <label class="btn ghost" for="imp" style="display:grid;place-items:center">Backup laden<input id="imp" type="file" accept="application/json,.json" hidden></label>
+  </div>
+  <div class="tabs"><button class="tab" id="toHome">Lernen</button><button class="tab on">Wörter</button></div>
+</section>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const DAY=864e5;
+const SPK='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
+for(const b of document.querySelectorAll('.say'))b.innerHTML=SPK;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const midnight=(t=Date.now())=>{const d=new Date(t);d.setHours(0,0,0,0);return d.getTime()};
+const dayKey=(t=Date.now())=>{const d=new Date(t);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+/* ---- Speicher auf dem Gerät ---- */
+const load=(k,d)=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(_){return d}};
+const store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(_){$('status').textContent='Speichern auf dem Gerät fehlgeschlagen.'}};
+try{navigator.storage?.persist?.()}catch(_){}
+
+let cardList=load('sk_cards',[]),cards=new Map(cardList.map(c=>[c.id,c]));
+let prog=new Map(Object.entries(load('sk_progress',{})));
+let stats=load('sk_stats',{});
+let syncedAt=load('sk_synced',0);
+const saveProg=()=>store('sk_progress',Object.fromEntries(prog));
+
+let queue=[],cur=null,total=0,doneN=0,firstOk=0,revealed=false,view='home';
+
+function show(v){view=v;for(const s of ['home','learn','done','list'])$(s).classList.toggle('hide',s!==v);window.scrollTo(0,0);if(v==='home')renderHome();if(v==='list')renderList()}
+
+function items(){
+  const now=Date.now(),out=[];
+  for(const [id] of cards)for(const d of ['f','r']){const key=id+'__'+d,p=prog.get(key);out.push({id,d,key,p,due:!p||p.due<=now})}
+  return out;
+}
+function streakNow(){const y=dayKey(midnight()-DAY/2);return (stats.lastDay===dayKey()||stats.lastDay===y)?(stats.streak|0):0}
+function syncText(){
+  if(!syncedAt)return navigator.onLine?'Lade Karten …':'Offline – noch keine Karten geladen.';
+  const d=new Date(syncedAt),t=d.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'});
+  const when=dayKey(syncedAt)===dayKey()?'heute '+t:d.toLocaleDateString('de-DE',{day:'numeric',month:'short'})+' '+t;
+  return (navigator.onLine?'Karten aktualisiert ':'Offline · Karten vom ')+when;
+}
+
+function renderHome(){
+  if(view!=='home')return;
+  const s=streakNow();$('streakN').textContent=s;$('streak').classList.toggle('off',!s||stats.lastDay!==dayKey());
+  $('status').textContent=syncText();
+  const it=items(),due=it.filter(x=>x.due).length,neu=it.filter(x=>!x.p).length,ok=it.filter(x=>x.p&&x.p.interval>=21).length,learn=it.length-neu-ok;
+  $('dueN').textContent=due;$('dueL').textContent=due===1?'Karte fällig':'Karten fällig';
+  $('start').disabled=!due;$('start').textContent=due?'Lernen':'Alles erledigt';
+  if(!cards.size){$('dueSub').textContent='Noch keine Wörter. Schick Claude im Chat ein Wort aus deiner Geschichte.'}
+  else if(!due){const nx=it.filter(x=>x.p).map(x=>x.p.due).sort((a,b)=>a-b)[0];const dd=Math.round((midnight(nx)-midnight())/DAY);$('dueSub').textContent=nx?('Nächste Wiederholung '+(dd<=1?'morgen':'in '+dd+' Tagen')):''}
+  else $('dueSub').textContent=cards.size+(cards.size===1?' Wort':' Wörter')+' · beide Richtungen';
+  const n=it.length||1;
+  $('bars').innerHTML=[['Neu',neu,'var(--b)'],['Am Lernen',learn,'var(--o)'],['Gemeistert',ok,'var(--g)']].map(([l,v,c])=>`<div class="bar"><span>${l}</span><div class="track"><b style="width:${v/n*100}%;background:${c}"></b></div><span>${v}</span></div>`).join('');
+}
+
+function renderList(){
+  if(view!=='list')return;
+  const q=$('q').value.trim().toLowerCase();
+  const arr=[...cards.values()].sort((a,b)=>String(b.added||'').localeCompare(String(a.added||'')));
+  const f=arr.filter(c=>!q||(c.es+' '+c.de).toLowerCase().includes(q));
+  $('cnt').textContent=f.length+(f.length===1?' Wort':' Wörter');
+  $('items').innerHTML=f.map(c=>{
+    const ps=['f','r'].map(d=>prog.get(c.id+'__'+d));
+    const st=ps.every(p=>!p)?['p-new','Neu']:ps.every(p=>p&&p.interval>=21)?['p-ok','Sitzt']:['p-learn','Lernen'];
+    return `<li><button class="say sm" data-say="${esc(c.es)}" aria-label="Vorlesen">${SPK}</button><div class="t"><div class="es">${esc(c.es)}</div><div class="de">${esc(c.de)}${c.typ?' · '+esc(c.typ):''}</div></div><span class="pill ${st[0]}">${st[1]}</span></li>`}).join('');
+}
+
+/* ---- Karten von GitHub holen (wenn online) ---- */
+async function sync(){
+  try{
+    const r=await fetch('cards.json?t='+Date.now(),{cache:'no-store'});
+    if(!r.ok)throw 0;
+    const list=await r.json();
+    if(!Array.isArray(list))throw 0;
+    cardList=list;cards=new Map(list.map(c=>[c.id,c]));syncedAt=Date.now();
+    store('sk_cards',list);store('sk_synced',syncedAt);
+  }catch(_){}
+  renderHome();renderList();
+}
+
+/* ---- Lernen ---- */
+function start(){
+  const f=[],r=[];for(const x of items())if(x.due)(x.d==='f'?f:r).push({id:x.id,d:x.d,key:x.key,failed:false});
+  queue=shuffle(f).concat(shuffle(r));total=queue.length;doneN=0;firstOk=0;
+  if(!total)return;show('learn');next();
+}
+function next(){
+  $('progB').style.width=(total?doneN/total*100:0)+'%';
+  cur=queue.shift();
+  if(!cur){finish();return}
+  const c=cards.get(cur.id);if(!c){doneN++;next();return}
+  revealed=false;
+  const f=cur.d==='f';
+  $('dir').textContent=f?'Spanisch → Deutsch':'Deutsch → Spanisch';
+  $('front').textContent=f?c.es:c.de;
+  $('typ').textContent=c.typ||'';
+  $('back').textContent=f?c.de:c.es;
+  $('mini').textContent=f?c.es:c.de;
+  $('sayFront').classList.toggle('hide',!f);
+  $('sayBack').classList.toggle('hide',f);
+  const hasS=!!c.satz_es;$('sent').classList.toggle('hide',!hasS);
+  $('sEs').textContent=c.satz_es||'';$('sDe').textContent=c.satz_de||'';
+  $('acts').classList.add('hide');$('flip').classList.remove('hide');
+  const fl=$('flipper');fl.classList.add('noanim');fl.classList.remove('flipped');void fl.offsetWidth;fl.classList.remove('noanim');
+  const card=$('card');card.className='card';card.style.transform='';void card.offsetWidth;card.classList.add('pop');
+}
+function reveal(){
+  if(!cur)return;
+  $('flipper').classList.toggle('flipped');
+  if(revealed)return;revealed=true;
+  $('acts').classList.remove('hide');$('flip').classList.add('hide');
+}
+function answer(ok){
+  if(!cur||!revealed)return;
+  const now=Date.now(),old=prog.get(cur.key);
+  const p=old?{...old}:{interval:0,ease:2.5,reps:0,lapses:0};
+  if(ok){
+    if(cur.failed)p.interval=1;
+    else{p.interval=p.interval<1?1:p.interval<3?3:Math.round(p.interval*p.ease);if(old)p.ease=Math.min(3,p.ease+0.05);firstOk++}
+    p.reps++;p.due=midnight(now)+p.interval*DAY;doneN++;
+  }else{
+    if(!cur.failed&&old&&old.reps){p.lapses++;p.ease=Math.max(1.3,p.ease-0.2)}
+    p.interval=0;p.due=now;cur.failed=true;
+    queue.splice(Math.min(3,queue.length),0,cur);
+  }
+  p.last=now;prog.set(cur.key,p);saveProg();
+  const card=$('card');card.classList.add('snap',ok?'ok':'no');card.style.transform=`translateX(${ok?120:-120}%) rotate(${ok?12:-12}deg)`;
+  setTimeout(next,220);
+}
+function saveStreak(){
+  if(!doneN)return;
+  const t=dayKey(),y=dayKey(midnight()-DAY/2);
+  const s=stats.lastDay===t?(stats.streak|0)||1:stats.lastDay===y?(stats.streak|0)+1:1;
+  stats={lastDay:t,streak:s,best:Math.max(s,stats.best|0)};store('sk_stats',stats);
+}
+function finish(){
+  saveStreak();
+  $('kN').textContent=total;$('kP').textContent=Math.round(firstOk/(total||1)*100)+'%';$('kS').textContent=stats.streak|0;
+  $('doneTxt').textContent=firstOk===total?'Alles auf Anhieb gewusst':'Schwierige Karten kommen bald wieder';
+  show('done');
+}
+function quit(){queue=[];cur=null;saveStreak();show('home')}
+
+/* Touch: tippen = umdrehen, wischen = bewerten */
+{
+  const card=$('card');let x0=null,y0=0,dx=0,moved=false;
+  const back=()=>{card.classList.add('snap');card.classList.remove('ok','no','dragging');card.style.transform=''};
+  card.addEventListener('pointerdown',e=>{if(e.target.closest('.say'))return;x0=e.clientX;y0=e.clientY;dx=0;moved=false;try{card.setPointerCapture(e.pointerId)}catch(_){}card.classList.add('dragging');card.classList.remove('snap','pop')});
+  card.addEventListener('pointermove',e=>{if(x0===null)return;dx=e.clientX-x0;if(!moved&&Math.hypot(dx,e.clientY-y0)>10)moved=true;if(moved){card.style.transform=`translateX(${dx}px) rotate(${dx/18}deg)`;card.classList.toggle('ok',revealed&&dx>50);card.classList.toggle('no',revealed&&dx<-50)}});
+  const end=()=>{if(x0===null)return;x0=null;card.classList.remove('dragging');
+    if(!moved){back();reveal();return}
+    if(Math.abs(dx)>80){if(revealed){answer(dx>0);return}back();reveal();return}
+    back()};
+  card.addEventListener('pointerup',end);card.addEventListener('pointercancel',()=>{x0=null;back()});
+  card.addEventListener('touchmove',e=>e.preventDefault(),{passive:false});
+}
+
+/* ---- Aussprache (Stimme des Geräts, offline) ---- */
+const synth=window.speechSynthesis;
+let voice=null;
+function pickVoice(){const v=synth?.getVoices()||[];voice=v.find(x=>/^es[-_]ES/i.test(x.lang))||v.find(x=>/^es/i.test(x.lang))||null}
+if(synth){document.body.classList.remove('no-tts');pickVoice();synth.addEventListener?.('voiceschanged',pickVoice)}
+function speak(text){if(!synth||!text)return;synth.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=voice?.lang||'es-ES';if(voice)u.voice=voice;u.rate=.9;synth.speak(u)}
+$('sayFront').onclick=()=>speak(cards.get(cur?.id)?.es);
+$('sayBack').onclick=()=>speak(cards.get(cur?.id)?.es);
+$('saySent').onclick=()=>speak(cards.get(cur?.id)?.satz_es);
+$('items').addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)speak(b.dataset.say)});
+
+/* ---- Backup ---- */
+$('exp').onclick=()=>{
+  const data={version:1,exportedAt:new Date().toISOString(),progress:Object.fromEntries(prog),stats};
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}));
+  a.download='vokabeln-backup-'+dayKey()+'.json';document.body.append(a);a.click();a.remove();
+};
+$('imp').onchange=async e=>{
+  const f=e.target.files[0];if(!f)return;
+  try{const d=JSON.parse(await f.text());if(!d.progress)throw 0;prog=new Map(Object.entries(d.progress));if(d.stats)stats=d.stats;saveProg();store('sk_stats',stats);$('cnt').textContent='Backup geladen ✓';renderList()}
+  catch(_){$('cnt').textContent='Diese Datei ist kein gültiges Backup.'}
+  e.target.value='';
+};
+
+$('flip').onclick=reveal;$('yes').onclick=()=>answer(true);$('no').onclick=()=>answer(false);
+$('start').onclick=start;$('quit').onclick=quit;$('back').onclick=()=>show('home');
+$('toList').onclick=()=>show('list');$('toHome').onclick=()=>show('home');
+$('q').addEventListener('input',renderList);
+addEventListener('keydown',e=>{if(view!=='learn'||e.target.tagName==='INPUT')return;if(e.key===' '||e.key==='Enter'){e.preventDefault();revealed?answer(true):reveal()}else if(e.key==='ArrowRight')answer(true);else if(e.key==='ArrowLeft')answer(false)});
+addEventListener('online',sync);addEventListener('offline',renderHome);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&view!=='learn')sync()});
+
+renderHome();sync();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+</script>
+</body>
+</html>
