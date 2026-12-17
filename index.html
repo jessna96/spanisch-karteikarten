@@ -208,7 +208,7 @@ function syncText(){
   if(!syncedAt)return navigator.onLine?'Lade Karten …':'Offline – noch keine Karten geladen.';
   const d=new Date(syncedAt),t=d.toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'});
   const when=dayKey(syncedAt)===dayKey()?'heute '+t:d.toLocaleDateString('de-DE',{day:'numeric',month:'short'})+' '+t;
-  return (navigator.onLine?'Karten aktualisiert ':'Offline · Karten vom ')+when;
+  return (navigator.onLine?'Karten aktualisiert: ':'Offline · Karten-Stand: ')+when;
 }
 
 function renderHome(){
