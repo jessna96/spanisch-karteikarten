@@ -89,6 +89,8 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--b);outline-offs
 .flipper.flipped{transform:rotateY(180deg)}
 .flipper.noanim{transition:none}
 .side{position:absolute;inset:0;border-radius:24px;border:2px solid var(--line);border-bottom-width:5px;background:var(--bg);padding:24px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;backface-visibility:hidden;-webkit-backface-visibility:hidden;transform:translateZ(1px);overflow:auto;transition:border-color .15s,background .15s}
+.flipper:not(.flipped) .backside,.flipper.flipped .side:not(.backside){pointer-events:none}
+.say.on{background:var(--g);box-shadow:0 4px 0 var(--gd)}
 .side.backside{transform:rotateY(180deg) translateZ(1px)}
 .card.ok .side{border-color:var(--g);background:color-mix(in srgb,var(--g) 8%,var(--bg))}
 .card.no .side{border-color:var(--r);background:color-mix(in srgb,var(--r) 8%,var(--bg))}
@@ -330,13 +332,28 @@ function quit(){queue=[];cur=null;saveStreak();show('home')}
 /* ---- Aussprache (Stimme des Geräts, offline) ---- */
 const synth=window.speechSynthesis;
 let voice=null;
-function pickVoice(){const v=synth?.getVoices()||[];voice=v.find(x=>/^es[-_]ES/i.test(x.lang))||v.find(x=>/^es/i.test(x.lang))||null}
-if(synth){document.body.classList.remove('no-tts');pickVoice();synth.addEventListener?.('voiceschanged',pickVoice)}
-function speak(text){if(!synth||!text)return;synth.cancel();const u=new SpeechSynthesisUtterance(text);u.lang=voice?.lang||'es-ES';if(voice)u.voice=voice;u.rate=.9;synth.speak(u)}
-$('sayFront').onclick=()=>speak(cards.get(cur?.id)?.es);
-$('sayBack').onclick=()=>speak(cards.get(cur?.id)?.es);
-$('saySent').onclick=()=>speak(cards.get(cur?.id)?.satz_es);
-$('items').addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)speak(b.dataset.say)});
+function pickVoice(){
+  const v=(synth&&synth.getVoices())||[];
+  const es=v.filter(x=>/^es/i.test(x.lang));
+  // Lateinamerika zuerst, dann Spanien; bessere Stimmen (Enhanced/Premium) bevorzugt
+  const rank=x=>(/MX|US|419|CO|AR/i.test(x.lang)?0:/ES/i.test(x.lang)?1:2)*10-(/enhanced|premium|erweitert/i.test(x.name)?1:0);
+  voice=es.sort((a,b)=>rank(a)-rank(b))[0]||null;
+}
+if(synth){document.body.classList.remove('no-tts');pickVoice();synth.onvoiceschanged=pickVoice}
+function speak(text,btn){
+  if(!synth||!text)return;
+  if(!voice)pickVoice();
+  if(synth.speaking||synth.pending)synth.cancel();
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=voice?voice.lang:'es-MX';if(voice)u.voice=voice;u.rate=.85;u.volume=1;
+  if(btn){btn.classList.add('on');u.onend=u.onerror=()=>btn.classList.remove('on')}
+  synth.speak(u);synth.resume();
+  if(!voice&&synth.getVoices().length){$('status').textContent='Keine spanische Stimme gefunden – siehe Einstellungen > Bedienungshilfen > Gesprochene Inhalte > Stimmen.'}
+}
+$('sayFront').onclick=e=>speak(cards.get(cur?.id)?.es,e.currentTarget);
+$('sayBack').onclick=e=>speak(cards.get(cur?.id)?.es,e.currentTarget);
+$('saySent').onclick=e=>speak(cards.get(cur?.id)?.satz_es,e.currentTarget);
+$('items').addEventListener('click',e=>{const b=e.target.closest('[data-say]');if(b)speak(b.dataset.say,b)});
 
 /* ---- Backup ---- */
 $('exp').onclick=()=>{
