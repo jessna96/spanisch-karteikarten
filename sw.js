@@ -1,5 +1,5 @@
 // Offline-Cache: Netz zuerst, bei Offline (oder nach 4 s) aus dem Cache
-const CACHE='vokabeln-v3';
+const CACHE='vokabeln-v4';
 const SHELL=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png','cards.json'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
@@ -16,7 +16,7 @@ self.addEventListener('fetch',e=>{
     let done=false;
     const fromCache=()=>caches.match(key,{ignoreSearch:true}).then(hit=>{if(!done&&hit){done=true;resolve(hit)}return hit});
     const t=setTimeout(fromCache,4000);
-    fetch(req).then(res=>{
+    fetch(req.url,{cache:'no-cache',credentials:'same-origin'}).then(res=>{
       clearTimeout(t);
       if(res.ok){const copy=res.clone();caches.open(CACHE).then(c=>c.put(key,copy))}
       if(!done){done=true;resolve(res)}
