@@ -369,5 +369,40 @@
   "de": "mit weit aufgerissenen Augen",
   "es": "abriendo mucho los ojos",
   "typ": "Gerundium (-iendo) · Grundform: abrir"
+ },
+ {
+  "id": "c-he-dicho",
+  "es": "he dicho",
+  "de": "ich habe gesagt",
+  "typ": "Verb, Perfekt: he + Partizip · Grundform: decir",
+  "added": "2026-12-19T22:56:01Z"
+ },
+ {
+  "id": "g-decir",
+  "es": "decir",
+  "de": "sagen",
+  "typ": "Verb, Grundform (unregelmäßig) · Partizip: dicho",
+  "added": "2026-12-19T22:56:02Z"
+ },
+ {
+  "id": "c-estupendo",
+  "es": "¡estupendo! · estupenda",
+  "de": "großartig!, toll!, super!",
+  "typ": "Adjektiv / Ausruf (m. · f.)",
+  "added": "2026-12-19T22:56:03Z"
+ },
+ {
+  "id": "c-a-ver",
+  "es": "a ver",
+  "de": "mal sehen; lass mal sehen",
+  "typ": "Feste Wendung · von ver (sehen)",
+  "added": "2026-12-19T22:56:04Z"
+ },
+ {
+  "id": "g-ver",
+  "es": "ver",
+  "de": "sehen",
+  "typ": "Verb, Grundform (unregelmäßig) · Partizip: visto",
+  "added": "2026-12-19T22:56:05Z"
  }
 ]
