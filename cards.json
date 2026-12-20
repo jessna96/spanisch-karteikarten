@@ -411,5 +411,12 @@
   "de": "fertig, bereit · (mit ser) klug, schlau",
   "typ": "Adjektiv (m. · f.) · estar listo = fertig sein, ser listo = klug sein",
   "added": "2026-12-20T00:31:01Z"
+ },
+ {
+  "id": "g-aprender",
+  "es": "aprender",
+  "de": "lernen",
+  "typ": "Verb, Grundform · aprende = er/sie lernt; lerne! · aprendí = ich lernte",
+  "added": "2026-12-20T01:56:01Z"
  }
 ]
