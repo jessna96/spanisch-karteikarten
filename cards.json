@@ -439,5 +439,19 @@
   "de": "(sich etw.) ausziehen, abnehmen",
   "typ": "Verb, reflexiv, Grundform · quitar = wegnehmen, entfernen",
   "added": "2026-12-20T02:09:02Z"
+ },
+ {
+  "id": "c-perdido",
+  "es": "perdido · perdida",
+  "de": "verloren; verlaufen, verirrt",
+  "typ": "Adjektiv / Partizip (m. · f.) · estar perdido = sich verlaufen haben · Grundform: perder",
+  "added": "2026-12-20T02:22:01Z"
+ },
+ {
+  "id": "g-perder",
+  "es": "perder",
+  "de": "verlieren; verpassen",
+  "typ": "Verb, Grundform (e → ie: pierdo) · perderse = sich verlaufen",
+  "added": "2026-12-20T02:22:02Z"
  }
 ]
