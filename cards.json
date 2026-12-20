@@ -425,5 +425,19 @@
   "de": "stimmt's?, oder?, nicht wahr? · auch: wetten, dass?",
   "typ": "Feste Wendung (Umgangssprache)",
   "added": "2026-12-20T01:57:31Z"
+ },
+ {
+  "id": "c-quitatela",
+  "es": "¡quítatela!",
+  "de": "zieh sie aus!, nimm sie ab!",
+  "typ": "Imperativ (du) + te + la · quita + te (dir) + la (sie, f.) · Grundform: quitarse",
+  "added": "2026-12-20T02:09:01Z"
+ },
+ {
+  "id": "g-quitarse",
+  "es": "quitarse",
+  "de": "(sich etw.) ausziehen, abnehmen",
+  "typ": "Verb, reflexiv, Grundform · quitar = wegnehmen, entfernen",
+  "added": "2026-12-20T02:09:02Z"
  }
 ]
