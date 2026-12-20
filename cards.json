@@ -404,5 +404,12 @@
   "de": "sehen",
   "typ": "Verb, Grundform (unregelmäßig) · Partizip: visto",
   "added": "2026-12-19T22:56:05Z"
+ },
+ {
+  "id": "c-listo",
+  "es": "listo · lista",
+  "de": "fertig, bereit · (mit ser) klug, schlau",
+  "typ": "Adjektiv (m. · f.) · estar listo = fertig sein, ser listo = klug sein",
+  "added": "2026-12-20T00:31:01Z"
  }
 ]
