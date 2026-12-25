@@ -4,16 +4,17 @@
   "added": "2026-12-17T21:27:01Z",
   "de": "kühn, wagemutig",
   "es": "audaz",
-  "typ": "Adjektiv (m./f.)"
+  "wortart": "Adjektiv"
  },
  {
   "id": "c-llevaba",
   "added": "2026-12-17T21:27:02Z",
-  "de": "war schon (seit) … dabei; hier: llevar + Zeit + -ando = etw. seit … tun",
+  "de": "war schon seit … dabei (etw. zu tun)",
   "es": "llevaba",
   "satz_de": "Sie/Er klärte erst seit Kurzem Mordfälle auf.",
   "satz_es": "Llevaba poco tiempo resolviendo casos de asesinatos.",
-  "typ": "Verb, Imperfekt (ich/er/sie) · Grundform: llevar"
+  "wortart": "Verb, Vergangenheit",
+  "info": "Imperfekt · Grundform: llevar · llevar + Zeit + -ando = etw. seit … tun"
  },
  {
   "id": "c-asesinatos",
@@ -22,60 +23,65 @@
   "es": "los asesinatos · el asesinato",
   "satz_de": "Sie/Er klärte erst seit Kurzem Mordfälle auf.",
   "satz_es": "Llevaba poco tiempo resolviendo casos de asesinatos.",
-  "typ": "Substantiv, m. (Plural · Singular)"
+  "wortart": "Substantiv, Plural · Singular"
  },
  {
   "id": "c-aunque",
   "added": "2026-12-17T21:27:04Z",
   "de": "obwohl; auch wenn",
   "es": "aunque",
-  "typ": "Konjunktion"
+  "wortart": "Konjunktion"
  },
  {
   "id": "c-apartada",
   "added": "2026-12-17T21:27:05Z",
   "de": "abgelegen, abseits",
   "es": "apartada",
-  "typ": "Adjektiv, f. · Grundform: apartado"
+  "wortart": "Adjektiv, weiblich",
+  "info": "Grundform: apartado"
  },
  {
   "id": "c-aparentemente",
   "added": "2026-12-17T21:49:01Z",
   "de": "anscheinend, offenbar",
   "es": "aparentemente",
-  "typ": "Adverb"
+  "wortart": "Adverb"
  },
  {
   "id": "c-algun",
   "added": "2026-12-17T21:49:02Z",
   "de": "irgendein, ein (gewisser)",
   "es": "algún",
-  "typ": "Begleiter, m. Sg. (vor Substantiv) · Grundform: alguno"
+  "wortart": "Begleiter, vor männl. Substantiv",
+  "info": "Grundform: alguno"
  },
  {
   "id": "c-lluvioso",
   "added": "2026-12-17T21:49:03Z",
   "de": "regnerisch",
   "es": "lluvioso",
-  "typ": "Adjektiv, m. · f.: lluviosa"
+  "wortart": "Adjektiv",
+  "info": "weiblich: lluviosa"
  },
  {
   "id": "c-fue",
   "added": "2026-12-17T21:50:01Z",
-  "de": "ging; fuhr (hier) · auch: war",
+  "de": "ging",
   "es": "fue",
   "satz_de": "Sie/Er ging in die Küche.",
   "satz_es": "Fue a la cocina.",
-  "typ": "Verb, Indefinido (er/sie) · Grundform: ir (gehen) – gleiche Form wie bei ser (sein)"
+  "wortart": "Verb, Vergangenheit",
+  "info": "Indefinido von ir · gleiche Form bei ser = war"
  },
  {
   "id": "c-mezcla",
   "added": "2026-12-17T21:50:02Z",
-  "de": "die Mischung (hier: Kaffeemischung)",
+  "de": "die Mischung",
   "es": "la mezcla",
   "satz_de": "Sie/Er machte ihren/seinen Kaffee mit einer neuen Mischung, die sie/er im Laden an der Ecke gekauft hatte.",
   "satz_es": "Preparó su café con una nueva mezcla que había comprado en la tienda de la esquina.",
-  "typ": "Substantiv, f."
+  "wortart": "Substantiv",
+  "info": "hier: Kaffeemischung"
  },
  {
   "id": "c-habia-comprado",
@@ -84,7 +90,8 @@
   "es": "había comprado",
   "satz_de": "Sie/Er machte ihren/seinen Kaffee mit einer neuen Mischung, die sie/er im Laden an der Ecke gekauft hatte.",
   "satz_es": "Preparó su café con una nueva mezcla que había comprado en la tienda de la esquina.",
-  "typ": "Plusquamperfekt: había + Partizip · Grundform: comprar"
+  "wortart": "Verb, Plusquamperfekt",
+  "info": "había + Partizip · Grundform: comprar"
  },
  {
   "id": "c-esquina",
@@ -93,7 +100,7 @@
   "es": "la esquina",
   "satz_de": "Sie/Er machte ihren/seinen Kaffee mit einer neuen Mischung, die sie/er im Laden an der Ecke gekauft hatte.",
   "satz_es": "Preparó su café con una nueva mezcla que había comprado en la tienda de la esquina.",
-  "typ": "Substantiv, f."
+  "wortart": "Substantiv"
  },
  {
   "id": "c-sabores",
@@ -102,14 +109,14 @@
   "es": "los sabores · el sabor",
   "satz_de": "Sie mochte exotische Geschmacksrichtungen sehr.",
   "satz_es": "A ella le gustaban mucho los sabores exóticos.",
-  "typ": "Substantiv, m. (Plural · Singular)"
+  "wortart": "Substantiv, Plural · Singular"
  },
  {
   "id": "c-por-eso",
   "added": "2026-12-17T21:55:01Z",
   "de": "deshalb, darum",
   "es": "por eso",
-  "typ": "Redewendung (Konnektor)"
+  "wortart": "Redewendung"
  },
  {
   "id": "c-abrio",
@@ -118,7 +125,8 @@
   "es": "abrió",
   "satz_de": "Sie öffnete den Schrank und holte eine Tasse heraus.",
   "satz_es": "Abrió el armario y sacó una taza.",
-  "typ": "Verb, Indefinido (er/sie) · Grundform: abrir"
+  "wortart": "Verb, Vergangenheit",
+  "info": "Indefinido · Grundform: abrir"
  },
  {
   "id": "c-armario",
@@ -127,7 +135,7 @@
   "es": "el armario",
   "satz_de": "Sie öffnete den Schrank und holte eine Tasse heraus.",
   "satz_es": "Abrió el armario y sacó una taza.",
-  "typ": "Substantiv, m."
+  "wortart": "Substantiv"
  },
  {
   "id": "c-saco",
@@ -136,21 +144,23 @@
   "es": "sacó",
   "satz_de": "Sie öffnete den Schrank und holte eine Tasse heraus.",
   "satz_es": "Abrió el armario y sacó una taza.",
-  "typ": "Verb, Indefinido (er/sie) · Grundform: sacar"
+  "wortart": "Verb, Vergangenheit",
+  "info": "Indefinido · Grundform: sacar"
  },
  {
   "id": "c-nevera",
   "added": "2026-12-17T21:57:01Z",
   "de": "der Kühlschrank",
   "es": "la nevera",
-  "typ": "Substantiv, f."
+  "wortart": "Substantiv"
  },
  {
   "id": "c-termino",
   "added": "2026-12-17T21:57:31Z",
   "de": "beendete; endete, war zu Ende",
   "es": "terminó",
-  "typ": "Verb, Indefinido (er/sie/es) · Grundform: terminar"
+  "wortart": "Verb, Vergangenheit",
+  "info": "Indefinido · Grundform: terminar"
  },
  {
   "id": "c-se-sento",
@@ -159,16 +169,18 @@
   "es": "se sentó",
   "satz_de": "Sie setzte sich an den Küchentisch.",
   "satz_es": "Se sentó en la mesa de la cocina.",
-  "typ": "Verb, reflexiv, Indefinido (er/sie) · Grundform: sentarse"
+  "wortart": "Verb, reflexiv, Vergangenheit",
+  "info": "Indefinido · Grundform: sentarse"
  },
  {
   "id": "c-como-da",
   "added": "2026-12-17T21:59:01Z",
   "de": "da, weil",
-  "es": "como (am Satzanfang)",
+  "es": "como",
   "satz_de": "Da sie noch ein paar Minuten hatte, fing sie an, die Zeitung zu lesen.",
   "satz_es": "Como tenía todavía unos minutos, se puso a leer el periódico.",
-  "typ": "Konjunktion · sonst auch: wie / ich esse (comer)"
+  "wortart": "Konjunktion (am Satzanfang)",
+  "info": "sonst auch: wie · ich esse (comer)"
  },
  {
   "id": "c-todavia",
@@ -177,7 +189,7 @@
   "es": "todavía",
   "satz_de": "Da sie noch ein paar Minuten hatte, fing sie an, die Zeitung zu lesen.",
   "satz_es": "Como tenía todavía unos minutos, se puso a leer el periódico.",
-  "typ": "Adverb"
+  "wortart": "Adverb"
  },
  {
   "id": "c-se-puso-a",
@@ -186,77 +198,82 @@
   "es": "se puso a",
   "satz_de": "Da sie noch ein paar Minuten hatte, fing sie an, die Zeitung zu lesen.",
   "satz_es": "Como tenía todavía unos minutos, se puso a leer el periódico.",
-  "typ": "Verb + a + Infinitiv · Grundform: ponerse a"
+  "wortart": "Verb + Infinitiv, Vergangenheit",
+  "info": "Grundform: ponerse a"
  },
  {
   "id": "g-llevar",
   "added": "2026-12-17T22:01:01Z",
   "de": "tragen; mitbringen; (Zeit) verbringen",
   "es": "llevar",
-  "typ": "Verb, Grundform · llevar + Zeit + -ando = etw. seit … tun"
+  "wortart": "Verb, Grundform",
+  "info": "llevar + Zeit + -ando = etw. seit … tun"
  },
  {
   "id": "g-apartado",
   "added": "2026-12-17T22:01:02Z",
   "de": "abgelegen, abseits",
   "es": "apartado",
-  "typ": "Adjektiv, Grundform (m.) · f.: apartada"
+  "wortart": "Adjektiv, Grundform",
+  "info": "weiblich: apartada"
  },
  {
   "id": "g-alguno",
   "added": "2026-12-17T22:01:03Z",
   "de": "irgendein, einige",
   "es": "alguno",
-  "typ": "Begleiter, Grundform · vor m. Substantiv: algún"
+  "wortart": "Begleiter, Grundform",
+  "info": "vor männl. Substantiv: algún"
  },
  {
   "id": "g-ir",
   "added": "2026-12-17T22:01:05Z",
   "de": "gehen, fahren",
   "es": "ir",
-  "typ": "Verb, Grundform (unregelmäßig)"
+  "wortart": "Verb, Grundform",
+  "info": "unregelmäßig"
  },
  {
   "id": "g-comprar",
   "added": "2026-12-17T22:01:06Z",
   "de": "kaufen",
   "es": "comprar",
-  "typ": "Verb, Grundform"
+  "wortart": "Verb, Grundform"
  },
  {
   "id": "g-abrir",
   "added": "2026-12-17T22:01:08Z",
   "de": "öffnen",
   "es": "abrir",
-  "typ": "Verb, Grundform"
+  "wortart": "Verb, Grundform"
  },
  {
   "id": "g-sacar",
   "added": "2026-12-17T22:01:09Z",
   "de": "herausnehmen, herausholen",
   "es": "sacar",
-  "typ": "Verb, Grundform"
+  "wortart": "Verb, Grundform"
  },
  {
   "id": "g-terminar",
   "added": "2026-12-17T22:01:10Z",
   "de": "beenden; enden",
   "es": "terminar",
-  "typ": "Verb, Grundform"
+  "wortart": "Verb, Grundform"
  },
  {
   "id": "g-sentarse",
   "added": "2026-12-17T22:01:11Z",
   "de": "sich setzen",
   "es": "sentarse",
-  "typ": "Verb, reflexiv, Grundform"
+  "wortart": "Verb, reflexiv, Grundform"
  },
  {
   "id": "g-ponerse-a",
   "added": "2026-12-17T22:01:12Z",
   "de": "anfangen zu, beginnen zu",
   "es": "ponerse a",
-  "typ": "Verb + a + Infinitiv, Grundform"
+  "wortart": "Verb + Infinitiv, Grundform"
  },
  {
   "id": "c-habia",
@@ -265,44 +282,49 @@
   "es": "había",
   "satz_de": "Es gab nichts Interessantes.",
   "satz_es": "No había nada interesante.",
-  "typ": "Verb, Imperfekt (ich/er/sie) · Grundform: haber"
+  "wortart": "Verb, Vergangenheit",
+  "info": "Imperfekt · Grundform: haber"
  },
  {
   "id": "g-haber",
   "added": "2026-12-17T22:02:02Z",
-  "de": "haben (Hilfsverb); es gibt → hay",
+  "de": "haben (Hilfsverb); es gibt",
   "es": "haber",
-  "typ": "Verb, Grundform (unregelmäßig)"
+  "wortart": "Verb, Grundform",
+  "info": "unregelmäßig · es gibt = hay"
  },
  {
   "id": "c-no-nada",
   "added": "2026-12-17T22:02:31Z",
-  "de": "nichts (doppelte Verneinung)",
+  "de": "nichts",
   "es": "no … nada",
   "satz_de": "Es gab nichts Interessantes.",
   "satz_es": "No había nada interesante.",
-  "typ": "Verneinung: no + Verb + nada"
+  "wortart": "Verneinung",
+  "info": "doppelte Verneinung: no + Verb + nada"
  },
  {
   "id": "c-de-nada",
   "added": "2026-12-17T22:03:01Z",
   "de": "gern geschehen, keine Ursache",
   "es": "de nada",
-  "typ": "Feste Wendung (Antwort auf gracias)"
+  "wortart": "Feste Wendung",
+  "info": "Antwort auf gracias"
  },
  {
   "id": "c-con-gusto",
   "added": "2026-12-17T22:03:02Z",
   "de": "gern geschehen; sehr gern",
   "es": "con (mucho) gusto",
-  "typ": "Feste Wendung · in Costa Rica die typische Antwort auf gracias"
+  "wortart": "Feste Wendung",
+  "info": "in Costa Rica die typische Antwort auf gracias"
  },
  {
   "id": "c-mucho-gusto",
   "added": "2026-12-17T22:03:03Z",
   "de": "freut mich (beim Kennenlernen)",
   "es": "mucho gusto",
-  "typ": "Feste Wendung"
+  "wortart": "Feste Wendung"
  },
  {
   "id": "c-por-lo-general",
@@ -311,7 +333,7 @@
   "es": "por lo general",
   "satz_de": "Die Nachrichten ihrer Stadt waren meistens langweilig.",
   "satz_es": "Las noticias de su ciudad eran por lo general aburridas.",
-  "typ": "Feste Wendung (Adverb)"
+  "wortart": "Feste Wendung"
  },
  {
   "id": "c-noticias",
@@ -320,7 +342,7 @@
   "es": "las noticias · la noticia",
   "satz_de": "Die Nachrichten ihrer Stadt waren meistens langweilig.",
   "satz_es": "Las noticias de su ciudad eran por lo general aburridas.",
-  "typ": "Substantiv, f. (Plural · Singular)"
+  "wortart": "Substantiv, Plural · Singular"
  },
  {
   "id": "c-despues-de",
@@ -329,7 +351,7 @@
   "es": "después de + Infinitiv",
   "satz_de": "Aber an diesem Tag fand sie, nachdem sie mehrere Seiten umgeblättert hatte, einen Artikel, der ihre Aufmerksamkeit erregte.",
   "satz_es": "Pero ese día, después de pasar varias páginas, encontró un artículo que le llamó la atención.",
-  "typ": "Präposition + Infinitiv"
+  "wortart": "Präposition + Infinitiv"
  },
  {
   "id": "c-pasar-paginas",
@@ -338,7 +360,8 @@
   "es": "pasar (las) páginas",
   "satz_de": "Aber an diesem Tag fand sie, nachdem sie mehrere Seiten umgeblättert hatte, einen Artikel, der ihre Aufmerksamkeit erregte.",
   "satz_es": "Pero ese día, después de pasar varias páginas, encontró un artículo que le llamó la atención.",
-  "typ": "Verb + Substantiv · pasar = vorbeigehen, verbringen, weitergeben"
+  "wortart": "Verb + Substantiv",
+  "info": "pasar = auch vorbeigehen, verbringen, weitergeben"
  },
  {
   "id": "c-le-llamo-la-atencion",
@@ -347,111 +370,126 @@
   "es": "le llamó la atención",
   "satz_de": "Aber an diesem Tag fand sie, nachdem sie mehrere Seiten umgeblättert hatte, einen Artikel, der ihre Aufmerksamkeit erregte.",
   "satz_es": "Pero ese día, después de pasar varias páginas, encontró un artículo que le llamó la atención.",
-  "typ": "Verb, Indefinido · Grundform: llamar la atención (a alguien)"
+  "wortart": "Verb, Vergangenheit",
+  "info": "Indefinido · Grundform: llamar la atención"
  },
  {
   "id": "g-llamar-la-atencion",
   "added": "2026-12-17T22:07:04Z",
   "de": "(jemandem) auffallen, Aufmerksamkeit erregen",
   "es": "llamar la atención (a alguien)",
-  "typ": "Verb, Grundform · funktioniert wie gustar"
+  "wortart": "Verb, Grundform",
+  "info": "funktioniert wie gustar"
  },
  {
   "id": "c-vaya",
   "added": "2026-12-17T22:09:01Z",
   "de": "na so was!, wow!, Mensch!",
   "es": "¡vaya!",
-  "typ": "Ausruf · auch: Subjuntivo von ir (que te vaya bien = mach’s gut)"
+  "wortart": "Ausruf",
+  "info": "auch: Subjuntivo von ir · que te vaya bien = mach’s gut"
  },
  {
   "id": "c-abriendo-ojos",
   "added": "2026-12-17T22:10:01Z",
   "de": "mit weit aufgerissenen Augen",
   "es": "abriendo mucho los ojos",
-  "typ": "Gerundium (-iendo) · Grundform: abrir"
+  "wortart": "Gerundium",
+  "info": "Grundform: abrir"
  },
  {
   "id": "c-he-dicho",
   "es": "he dicho",
   "de": "ich habe gesagt",
-  "typ": "Verb, Perfekt: he + Partizip · Grundform: decir",
-  "added": "2026-12-19T22:56:01Z"
+  "added": "2026-12-19T22:56:01Z",
+  "wortart": "Verb, Perfekt",
+  "info": "he + Partizip · Grundform: decir"
  },
  {
   "id": "g-decir",
   "es": "decir",
   "de": "sagen",
-  "typ": "Verb, Grundform (unregelmäßig) · Partizip: dicho",
-  "added": "2026-12-19T22:56:02Z"
+  "added": "2026-12-19T22:56:02Z",
+  "wortart": "Verb, Grundform",
+  "info": "unregelmäßig · Partizip: dicho"
  },
  {
   "id": "c-estupendo",
   "es": "¡estupendo! · estupenda",
   "de": "großartig!, toll!, super!",
-  "typ": "Adjektiv / Ausruf (m. · f.)",
-  "added": "2026-12-19T22:56:03Z"
+  "added": "2026-12-19T22:56:03Z",
+  "wortart": "Adjektiv / Ausruf"
  },
  {
   "id": "c-a-ver",
   "es": "a ver",
   "de": "mal sehen; lass mal sehen",
-  "typ": "Feste Wendung · von ver (sehen)",
-  "added": "2026-12-19T22:56:04Z"
+  "added": "2026-12-19T22:56:04Z",
+  "wortart": "Feste Wendung",
+  "info": "von ver = sehen"
  },
  {
   "id": "g-ver",
   "es": "ver",
   "de": "sehen",
-  "typ": "Verb, Grundform (unregelmäßig) · Partizip: visto",
-  "added": "2026-12-19T22:56:05Z"
+  "added": "2026-12-19T22:56:05Z",
+  "wortart": "Verb, Grundform",
+  "info": "unregelmäßig · Partizip: visto"
  },
  {
   "id": "c-listo",
   "es": "listo · lista",
-  "de": "fertig, bereit · (mit ser) klug, schlau",
-  "typ": "Adjektiv (m. · f.) · estar listo = fertig sein, ser listo = klug sein",
-  "added": "2026-12-20T00:31:01Z"
+  "de": "fertig, bereit; klug, schlau",
+  "added": "2026-12-20T00:31:01Z",
+  "wortart": "Adjektiv",
+  "info": "estar listo = fertig sein · ser listo = klug sein"
  },
  {
   "id": "g-aprender",
   "es": "aprender",
   "de": "lernen",
-  "typ": "Verb, Grundform · aprende = er/sie lernt; lerne! · aprendí = ich lernte",
-  "added": "2026-12-20T01:56:01Z"
+  "added": "2026-12-20T01:56:01Z",
+  "wortart": "Verb, Grundform",
+  "info": "aprender a + Infinitiv = lernen, etw. zu tun"
  },
  {
   "id": "c-a-que-si",
   "es": "¿a que sí?",
-  "de": "stimmt's?, oder?, nicht wahr? · auch: wetten, dass?",
-  "typ": "Feste Wendung (Umgangssprache)",
-  "added": "2026-12-20T01:57:31Z"
+  "de": "stimmt's?, oder?, nicht wahr?",
+  "added": "2026-12-20T01:57:31Z",
+  "wortart": "Feste Wendung",
+  "info": "auch: wetten, dass?"
  },
  {
   "id": "c-quitatela",
   "es": "¡quítatela!",
   "de": "zieh sie aus!, nimm sie ab!",
-  "typ": "Imperativ (du) + te + la · quita + te (dir) + la (sie, f.) · Grundform: quitarse",
-  "added": "2026-12-20T02:09:01Z"
+  "added": "2026-12-20T02:09:01Z",
+  "wortart": "Verb, Befehlsform",
+  "info": "quita + te (dir) + la (sie) · Grundform: quitarse"
  },
  {
   "id": "g-quitarse",
   "es": "quitarse",
   "de": "(sich etw.) ausziehen, abnehmen",
-  "typ": "Verb, reflexiv, Grundform · quitar = wegnehmen, entfernen",
-  "added": "2026-12-20T02:09:02Z"
+  "added": "2026-12-20T02:09:02Z",
+  "wortart": "Verb, reflexiv, Grundform",
+  "info": "quitar = wegnehmen, entfernen"
  },
  {
   "id": "c-perdido",
   "es": "perdido · perdida",
   "de": "verloren; verlaufen, verirrt",
-  "typ": "Adjektiv / Partizip (m. · f.) · estar perdido = sich verlaufen haben · Grundform: perder",
-  "added": "2026-12-20T02:22:01Z"
+  "added": "2026-12-20T02:22:01Z",
+  "wortart": "Adjektiv / Partizip",
+  "info": "estar perdido = sich verlaufen haben · Grundform: perder"
  },
  {
   "id": "g-perder",
   "es": "perder",
   "de": "verlieren; verpassen",
-  "typ": "Verb, Grundform (e → ie: pierdo) · perderse = sich verlaufen",
-  "added": "2026-12-20T02:22:02Z"
+  "added": "2026-12-20T02:22:02Z",
+  "wortart": "Verb, Grundform",
+  "info": "e → ie: pierdo · perderse = sich verlaufen"
  }
 ]

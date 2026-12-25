@@ -124,6 +124,7 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--b);outline-offs
       <div class="side backside">
         <div class="mini" id="mini"></div>
         <div class="word" id="back"></div>
+        <div class="typ" id="info"></div>
         <button class="say" id="sayBack" aria-label="Vorlesen"></button>
         <div class="sent hide" id="sent"><button class="say sm" id="saySent" aria-label="Satz vorlesen"></button><div><p id="sEs"></p><p id="sDe"></p></div></div>
       </div>
@@ -236,7 +237,7 @@ function renderList(){
   $('items').innerHTML=f.map(c=>{
     const ps=['f','r'].map(d=>prog.get(c.id+'__'+d));
     const st=ps.every(p=>!p)?['p-new','Neu']:ps.every(p=>p&&p.interval>=21)?['p-ok','Sitzt']:['p-learn','Lernen'];
-    return `<li><button class="say sm" data-say="${esc(c.es)}" aria-label="Vorlesen">${SPK}</button><div class="t"><div class="es">${esc(c.es)}</div><div class="de">${esc(c.de)}${c.typ?' · '+esc(c.typ):''}</div></div><span class="pill ${st[0]}">${st[1]}</span></li>`}).join('');
+    return `<li><button class="say sm" data-say="${esc(c.es)}" aria-label="Vorlesen">${SPK}</button><div class="t"><div class="es">${esc(c.es)}</div><div class="de">${esc(c.de)}${[c.wortart,c.info||c.typ].filter(Boolean).map(x=>' · '+esc(x)).join('')}</div></div><span class="pill ${st[0]}">${st[1]}</span></li>`}).join('');
 }
 
 /* ---- Karten von GitHub holen (wenn online) ---- */
@@ -267,7 +268,8 @@ function next(){
   const f=cur.d==='f';
   $('dir').textContent=f?'Spanisch → Deutsch':'Deutsch → Spanisch';
   $('front').textContent=f?c.es:c.de;
-  $('typ').textContent=c.typ||'';
+  $('typ').textContent=c.wortart||'';
+  $('info').textContent=c.info||c.typ||'';$('info').classList.toggle('hide',!(c.info||c.typ));
   $('back').textContent=f?c.de:c.es;
   $('mini').textContent=f?c.es:c.de;
   $('sayFront').classList.toggle('hide',!f);
